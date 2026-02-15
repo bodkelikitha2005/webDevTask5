@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopEase</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>ShopEase 🛍️</h1>
+<nav>
+<button onclick="filterProducts('all')">All</button>
+<button onclick="filterProducts('electronics')">Electronics</button>
+<button onclick="filterProducts('clothing')">Clothing</button>
+<button onclick="filterProducts('kids')">Kids</button>
+</nav>
+<button id="cartBtn">Cart (<span id="cartCount">0</span>)</button>
+</header>
+
+<main id="productContainer" class="grid"></main>
+
+<!-- Cart Modal -->
+<div id="cartModal" class="modal hidden">
+<div class="cart-box">
+<h2>Your Cart</h2>
+<ul id="cartItems"></ul>
+<h3>Total: ₹<span id="total">0</span></h3>
+<button onclick="closeCart()">Close</button>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
